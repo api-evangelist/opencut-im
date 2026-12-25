@@ -1,4 +1,4 @@
-# opencut.im
+# OpenCut.im
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-opencut.im is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://opencut.im
+OpenCut.im is an independent browser-based timeline video editor that lets creators cut, trim, split and reorder clips across video, overlay and audio tracks, add titles and music, remove silent stretches and export MP4 files rendered on the device. Optional AI add-ons for auto captions, caption translation and text-to-speech voiceovers run against a credit balance, and the company publishes an MCP server so the editor can be driven from agents such as Claude or ChatGPT. The product is not affiliated with the OpenCut open-source editor.
+
+**Areas:** Video Editing · Browser-based Video Editor · Timeline Editor · AI Captions · Caption Translation · Text-to-Speech Voiceover · MP4 Export · Silence Remover · MCP Server
+
+## OpenCut.im on APIs.io
+
+Everything profiled for OpenCut.im is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/opencut-im/](https://apis.io/providers/opencut-im/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [OpenCut.im MCP API](https://apis.io/apis/opencut-im/opencutim-mcp-api/) — Streamable-HTTP Model Context Protocol server that lets a signed-in user's AI assistant send a video's audio track to an OpenCut.im account and receive…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [OpenCut.im Authentication](https://apis.io/security/opencut-im/opencut-im-authentication/)
+- [OpenCut.im Domain Security](https://apis.io/security/opencut-im/opencut-im-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [OpenCut.im Scopes](https://apis.io/scopes/opencut-im/opencut-im-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [OpenCut.im Plans Pricing](https://apis.io/plans/opencut-im/opencut-im-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [OpenCut.im Rate Limits](https://apis.io/rate-limits/opencut-im/opencut-im-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://opencut.im)
+- [Documentation](https://opencut.im/llms.txt)
+- [Pricing](https://opencut.im/pricing)
+- [Support](https://opencut.im/support)
+- [Terms of service](https://opencut.im/terms-of-service)
+- [Privacy policy](https://opencut.im/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 27.0** — thin · rubric 0.43.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 7.1 |
+| Developer ergonomics | 25.6 |
+| Access clarity | 48.5 |
+
+**Agent readiness 26.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 29.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/opencut-im/](https://apis.io/providers/opencut-im/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for OpenCut.im: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/opencut-im/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
